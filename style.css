@@ -1,0 +1,164 @@
+/* Estilos gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #070318;
+    color:  #000000;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+/* Header */
+header {
+    background-color: #000000;
+    color: #161616;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo h1 {
+    font-size: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a:hover {
+    color: #6787f1;
+}
+
+/* Main content */
+main {
+    padding: 40px 20px;
+}
+
+.saldo, .contas, .transferencia, .servicos {
+    background-color: #000000;
+    border-radius: 8px;
+    box-shadow: 0 1.5px 10px rgb(121, 255, 255);
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.saldo h2, .contas h2, .transferencia h2, .servicos h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.contas p {
+    color: #98e8f3;
+}
+
+.saldo-valor span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #98e8f3;
+}
+
+.conta {
+    margin-top: 15px;
+}
+
+.conta p {
+    margin-top: 5px;
+}
+
+/* Formulário de Transferência */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin: 10px 0 5px;
+}
+
+form input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 10px;
+    background-color: #131431;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #6787f1;
+}
+
+/* Seção de Serviços */
+.servicos h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.botoes {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.botao {
+    text-align: center;
+    background-color: #2C3E50;
+    padding: 20px;
+    border-radius: 8px;
+    width: 150px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.botao:hover {
+    transform: translateY(-5px);
+    background-color: #6787f1;
+}
+
+.botao img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.botao p {
+    color: white;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #2C3E50;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
